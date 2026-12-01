@@ -1,0 +1,47 @@
+{
+  "essais": 6,
+  "selections_llm": 6,
+  "sources_correctes": 6,
+  "details": [
+    {
+      "question": "Sous combien de temps prend-on en charge une urgence rouge ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 526.476
+    },
+    {
+      "question": "Quand a lieu le point des dossiers en souffrance ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 386.277
+    },
+    {
+      "question": "Quand a lieu l’inventaire des filtres ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 358.91
+    },
+    {
+      "question": "Quel canal utiliser pour joindre l’équipe de garde CVC ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 366.954
+    },
+    {
+      "question": "Vers qui transférer le ticket quand un article introuvable bloque l’ordre ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 418.095
+    },
+    {
+      "question": "Quel contrôle faire quand je déballe un colis au magasin ?",
+      "moteur": "RAG avec sélection LLM",
+      "source_ok": true,
+      "ms": 370.664
+    }
+  ],
+  "modele": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "runtime": "llama.cpp b12887",
+  "equipement": "CPU, 4 threads d’inférence",
+  "test": "6 requêtes séquentielles"
+}

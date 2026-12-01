@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas · Assistant maintenance</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="barre">
+    <div class="barre-contenu">
+      <a class="marque" href="/" aria-label="Atlas, assistant maintenance">
+        <span class="embleme" aria-hidden="true">A</span>
+        <span><strong>Atlas</strong><small>Assistant maintenance</small></span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <button id="nav-assistant" class="nav-actif" aria-controls="assistant" aria-current="page">Assistant</button>
+        <button id="nav-mesures" aria-controls="mesures">Résultats de recette</button>
+      </nav>
+      <span class="local"><i></i> Démo locale · Données fictives</span>
+    </div>
+  </header>
+  <main>
+    <section id="assistant">
+      <div class="entete-page">
+        <div><h1>Trouver la règle applicable</h1>
+        <p>Consultez les procédures de maintenance et vérifiez le passage qui justifie la réponse.</p></div>
+      </div>
+      <div class="grille-assistant">
+        <div class="colonne">
+          <section class="carte requete" aria-labelledby="titre-question">
+            <form id="formulaire">
+              <label id="titre-question" for="question">Votre question</label>
+              <div class="ligne-question">
+                <input id="question" name="question" maxlength="500" required placeholder="Ex. Quel délai pour une demande de priorité P1 ?">
+                <button class="primaire" type="submit">Rechercher <span aria-hidden="true">→</span></button>
+              </div>
+            </form>
+            <div class="essais" aria-label="Questions de démonstration">
+              <span>Essayer</span>
+              <button id="essai-p1" class="pastille" type="button">Délai P1</button>
+              <button id="essai-hors" class="pastille" type="button">Accès intersite</button>
+              <button id="essai-absence" class="pastille" type="button">Question sans source</button>
+            </div>
+          </section>
+          <section class="carte reponse" aria-live="polite">
+            <div class="titre-section"><h2>Résultat de la recherche</h2><span id="etat" class="etat" hidden></span></div>
+            <p id="reponse" class="message">Posez une question pour afficher la règle et le document associé.</p>
+            <div id="source" class="source" hidden>
+              <div class="source-haut"><div><p id="source-ref" class="meta"></p><h3 id="source-titre"></h3></div><span id="version"></span></div>
+              <p id="source-repere" class="meta"></p>
+              <p id="extrait"></p>
+            </div>
+            <p id="statut-technique" class="note"></p>
+          </section>
+        </div>
+        <aside class="colonne">
+          <section class="carte contexte">
+            <h2>Contexte de recherche</h2>
+            <label for="profil">Profil simulé</label>
+            <select id="profil" autocomplete="off"></select>
+            <label for="arrete">Date de consultation</label>
+            <select id="arrete" autocomplete="off"></select>
+            <p>L’assistant consulte les documents communs et ceux autorisés pour le profil sélectionné.</p>
+            <label class="octroi-llm" id="option-llm" hidden><input type="checkbox" id="llm" checked> Sélection par le LLM local</label>
+          </section>
+          <section class="carte corpus">
+            <h2>Corpus de démonstration</h2>
+            <dl><div><dt>Documents distincts</dt><dd id="total-docs">—</dd></div>
+            <div><dt>Passages du corpus</dt><dd id="total-passages">—</dd></div>
+            <div><dt>Sites fictifs</dt><dd id="total-sites">—</dd></div></dl>
+          </section>
+        </aside>
+      </div>
+    </section>
+    <section id="mesures" hidden>
+      <div class="entete-page">
+        <div><h1>Comparer les parcours de recherche</h1>
+        <p>Mêmes questions, même corpus et mêmes droits par site.</p></div>
+      </div>
+      <div id="resume" class="chiffres"></div>
+      <div class="grille-mesures">
+        <section class="carte qualite">
+          <h2>Première source correcte</h2>
+          <p>40 questions avec une réponse documentée.</p>
+          <div id="comparaison" class="comparaison"></div>
+          <p class="note">La référence doit correspondre au document, à la version et à la section attendus.</p>
+        </section>
+        <section class="carte temps">
+          <h2>Temps technique sous charge</h2>
+          <p>RAG extractif sur le poste de test.</p>
+          <table><thead><tr><th>Utilisateurs</th><th>Requêtes</th><th>p95</th></tr></thead><tbody id="charge"></tbody></table>
+          <p class="note">Le temps de recherche des techniciens sera mesuré pendant le pilote.</p>
+        </section>
+      </div>
+      <div id="preuve-version" class="bandeau"></div>
+      <p class="note" id="limite"></p>
+    </section>
+  </main>
+  <footer><span>Prototype de candidature · Axians HPC &amp; IA</span><span>Atlas est un environnement fictif</span></footer>
+</body>
+</html>

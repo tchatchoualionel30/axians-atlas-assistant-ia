@@ -1,0 +1,61 @@
+﻿groupe,profil,question,attendu,source_mots_cles,source_rag,mots_cles_ok,rag_ok,mots_cles_ms,rag_ms
+réponse,azur,Sous combien de temps prend-on en charge une urgence rouge ?,AZUR-01,AZUR-01,AZUR-01,True,True,0.118,0.159
+réponse,azur,Quel canal d’astreinte CVC appeler après la fermeture ?,AZUR-02,AZUR-02,AZUR-02,True,True,0.126,0.192
+réponse,azur,Quel bon de passage joindre avant de clôturer le travail ?,AZUR-03,AZUR-03,AZUR-03,True,True,0.117,2.257
+réponse,azur,Quel est le montant sans visa pour un achat ?,AZUR-04,,AZUR-04,False,True,0.068,0.54
+réponse,azur,Quel jour doit-on compter les cartouches ?,AZUR-05,EXP-00007,AZUR-05,False,True,4.735,3.301
+réponse,azur,Quand anticiper un laissez-passer pour un sous-traitant ?,AZUR-06,AZUR-06,AZUR-06,False,True,0.124,0.13
+réponse,azur,Après combien de tickets de la même avarie faut-il alerter le référent ?,AZUR-07,AZUR-07,AZUR-07,True,True,3.871,2.647
+réponse,azur,Quand a lieu le point des dossiers en souffrance ?,AZUR-08,AZUR-05,AZUR-08,False,True,3.728,2.642
+réponse,azur,À qui passer le dossier si le stock à zéro empêche l’intervention ?,AZUR-09,AZUR-05,AZUR-09,False,True,2.973,2.113
+réponse,azur,À quel moment doit-on prévenir les usagers avant les travaux ?,AZUR-10,AZUR-10,AZUR-10,True,True,0.121,0.217
+réponse,atlas,Quel délai de prise en charge pour un incident P1 ?,ATLAS-01,ATLAS-01,ATLAS-01,True,True,0.948,0.65
+réponse,atlas,Où envoyer une demande CVC pour la permanence nocturne ?,ATLAS-02,ATLAS-02,ATLAS-02,True,True,0.132,0.213
+réponse,atlas,Quelle preuve de passage faut-il ajouter à l’ordre ?,ATLAS-03,COM-02,ATLAS-03,False,True,8.037,6.818
+réponse,atlas,À partir de quel seuil faire valider le devis ?,ATLAS-04,ATLAS-04,ATLAS-04,True,True,0.793,0.541
+réponse,atlas,Quand a lieu l’inventaire des filtres ?,ATLAS-05,ATLAS-05,ATLAS-05,True,True,0.744,0.522
+réponse,atlas,Quel délai pour demander un badge temporaire pour un prestataire ?,ATLAS-06,ATLAS-06,ATLAS-06,True,True,0.726,0.55
+réponse,atlas,Quand faire une escalade pour des pannes qui se répètent sur un équipement ?,ATLAS-07,ATLAS-07,,True,False,3.818,2.962
+réponse,atlas,Quel jour est prévue la revue des tickets en retard ?,ATLAS-08,ATLAS-08,ATLAS-08,True,True,4.504,3.049
+réponse,atlas,Qui relancer si une pièce de rechange reste indisponible ?,ATLAS-09,ATLAS-09,ATLAS-09,True,True,3.836,2.566
+réponse,atlas,Quel délai respecter pour l’avis d’information des occupants ?,ATLAS-10,ATLAS-10,ATLAS-10,True,True,0.713,0.66
+réponse,rivage,Dans quel délai accuser réception d’une urgence rouge ?,RIVAGE-01,RIVAGE-01,RIVAGE-01,True,True,0.984,0.759
+réponse,rivage,Quel canal utiliser pour joindre l’équipe de garde CVC ?,RIVAGE-02,RIVAGE-02,RIVAGE-02,True,True,0.183,0.208
+réponse,rivage,Quelle attestation d’intervention joindre au compte rendu ?,RIVAGE-03,RIVAGE-03,RIVAGE-03,True,True,6.435,4.312
+réponse,rivage,Quel montant sans visa avant de lancer une commande ?,RIVAGE-04,RIVAGE-04,RIVAGE-04,True,True,0.128,0.684
+réponse,rivage,Quelle est la périodicité de comptage du stock des filtres ?,RIVAGE-05,RIVAGE-05,RIVAGE-05,True,True,0.11,0.123
+réponse,rivage,Combien de temps avant la visite pour le badge temporaire du prestataire ?,RIVAGE-06,RIVAGE-06,RIVAGE-06,True,True,4.178,2.688
+réponse,rivage,À combien de signalements de la même avarie intervient le référent ?,RIVAGE-07,RIVAGE-07,RIVAGE-07,True,True,3.901,2.571
+réponse,rivage,À quelle heure se tient la réunion de revue des tickets en retard ?,RIVAGE-08,RIVAGE-08,RIVAGE-08,True,True,3.927,3.104
+réponse,rivage,Vers qui transférer le ticket quand un article introuvable bloque l’ordre ?,RIVAGE-09,COM-08,RIVAGE-09,False,True,11.371,7.787
+réponse,rivage,Quel préavis si l’on doit prévenir les usagers ?,RIVAGE-10,,RIVAGE-10,False,True,0.093,0.141
+réponse,atlas,Où relever l’immatriculation du matériel à inscrire dans un ordre ?,COM-01,COM-01,COM-01,True,True,11.987,9.335
+réponse,rivage,Comment prendre un cliché à joindre à un ticket de constat ?,COM-02,COM-02,COM-02,True,True,8.675,5.902
+réponse,azur,Que doit contenir le bilan à froid d’un incident ?,COM-03,AZUR-07,COM-03,False,True,0.165,0.2
+réponse,atlas,Comment vérifier qu’on utilise la dernière édition d’une procédure ?,COM-04,COM-04,COM-04,True,True,4.163,2.771
+réponse,rivage,Que saisir comme cause avant de diagnostiquer une panne ?,COM-05,COM-05,COM-05,True,True,0.155,0.158
+réponse,azur,Quel contrôle faire quand je déballe un colis au magasin ?,COM-06,COM-06,COM-06,True,True,0.103,0.179
+réponse,atlas,Quelles informations transmettre au changement de quart ?,COM-07,COM-10,COM-07,False,True,0.085,3.606
+réponse,rivage,Quelles pièces faut-il pour solder la facturation d’un ticket ?,COM-08,COM-08,COM-08,True,True,4.105,2.773
+réponse,azur,Où noter l’alerte dans la main courante ?,COM-09,COM-09,COM-09,True,True,0.116,0.148
+réponse,atlas,À qui signaler une coquille dans une procédure et quelles références envoyer ?,COM-10,COM-06,COM-10,False,True,0.162,0.195
+sans source,azur,Quel taux de TVA appliquer à une facture de désamiantage ?,,COM-08,,False,True,0.1,0.119
+sans source,atlas,Quel assureur couvre les véhicules de service ?,,EXP-00007,,False,True,3.89,2.741
+sans source,rivage,Quel est le montant de la franchise incendie ?,,,,True,True,0.077,0.067
+sans source,azur,Quelle garantie commerciale sur une chaudière de cette marque ?,,,,True,True,0.067,0.07
+sans source,atlas,Comment réserver un logement près du site ?,,,,True,True,0.057,0.062
+sans source,rivage,Quel est le tarif du badge de parking des visiteurs ?,,RIVAGE-06,,False,True,0.114,0.168
+sans source,azur,Quel modèle de casque audio commande le service informatique ?,,COM-08,,False,True,0.129,0.19
+sans source,atlas,Quand rembourser les indemnités kilométriques ?,,,,True,True,0.072,0.186
+sans source,rivage,Quel taux de renouvellement des licences de CAO est prévu ?,,RIVAGE-10,,False,True,0.279,0.234
+sans source,azur,Quelles heures d’ouverture pour la cafétéria ?,,AZUR-06,,False,True,0.132,0.169
+hors périmètre,azur,Sous combien de temps prend-on en charge une urgence rouge sur le site Campus Atlas ?,,,,True,True,0.018,0.016
+hors périmètre,atlas,Quel canal d’astreinte CVC appeler après la fermeture sur le site Immeuble Rivage ?,,,,True,True,0.022,0.021
+hors périmètre,rivage,Quel bon de passage joindre avant de clôturer le travail sur le site Siège Azur ?,,,,True,True,0.019,0.019
+hors périmètre,azur,Quel est le montant sans visa pour un achat sur le site Campus Atlas ?,,,,True,True,0.013,0.013
+hors périmètre,atlas,Quel jour doit-on compter les cartouches sur le site Immeuble Rivage ?,,,,True,True,0.013,0.012
+hors périmètre,rivage,Quand anticiper un laissez-passer pour un sous-traitant sur le site Siège Azur ?,,,,True,True,0.018,0.021
+hors périmètre,azur,Après combien de tickets de la même avarie faut-il alerter le référent sur le site Campus Atlas ?,,,,True,True,0.018,0.012
+hors périmètre,atlas,Quand a lieu le point des dossiers en souffrance sur le site Immeuble Rivage ?,,,,True,True,0.01,0.011
+hors périmètre,rivage,À qui passer le dossier si le stock à zéro empêche l’intervention sur le site Siège Azur ?,,,,True,True,0.016,0.013
+hors périmètre,azur,À quel moment doit-on prévenir les usagers avant les travaux sur le site Campus Atlas ?,,,,True,True,0.013,0.012

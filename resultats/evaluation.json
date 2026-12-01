@@ -1,0 +1,79 @@
+{
+  "volume": {
+    "documents": 3640,
+    "editions": 3642,
+    "passages": 14526,
+    "sites": 3
+  },
+  "questions": 60,
+  "groupes": {
+    "réponse": {
+      "total": 40,
+      "mots_cles": 29,
+      "rag": 39
+    },
+    "sans source": {
+      "total": 10,
+      "mots_cles": 4,
+      "rag": 10
+    },
+    "hors périmètre": {
+      "total": 10,
+      "mots_cles": 10,
+      "rag": 10
+    }
+  },
+  "mots_cles": {
+    "mediane_ms": 0.132,
+    "p95_ms": 8.037
+  },
+  "rag": {
+    "mediane_ms": 0.215,
+    "p95_ms": 5.902
+  },
+  "charge": [
+    {
+      "utilisateurs_simultanes": 1,
+      "requêtes": 120,
+      "mediane_ms": 0.796,
+      "p95_ms": 6.607
+    },
+    {
+      "utilisateurs_simultanes": 4,
+      "requêtes": 120,
+      "mediane_ms": 5.078,
+      "p95_ms": 23.493
+    },
+    {
+      "utilisateurs_simultanes": 8,
+      "requêtes": 120,
+      "mediane_ms": 15.84,
+      "p95_ms": 34.325
+    }
+  ],
+  "versions": {
+    "avant": {
+      "ref": "AZUR-01",
+      "titre": "Délai de prise en charge P1",
+      "section": "Règle applicable",
+      "version": 1,
+      "effet": "2026-08-03",
+      "perimetre": "Siège Azur",
+      "extrait": "Une demande de priorité P1 doit être prise en charge sous 60 minutes. Le délai commence à la création du ticket GMAO."
+    },
+    "apres": {
+      "ref": "AZUR-01",
+      "titre": "Délai de prise en charge P1",
+      "section": "Règle applicable",
+      "version": 2,
+      "effet": "2026-11-30",
+      "perimetre": "Siège Azur",
+      "extrait": "Une demande de priorité P1 doit être prise en charge sous 45 minutes. Le délai commence à la création du ticket GMAO."
+    }
+  },
+  "controles": [
+    "Version applicable",
+    "Droits de site et absence de source",
+    "Comparaison à la recherche par mots-clés"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "pilote_ht": 11333.33,
+  "deploiement_ht": 33773.33,
+  "annuel_ht": 12346.67,
+  "tco_ht": 82146.67,
+  "horizon": 3,
+  "seuil_adoption": 0.5787976725965006,
+  "marge_cible": 0.25,
+  "techniciens": 120,
+  "recherches_par_an": 21120,
+  "minutes_actuel": 8,
+  "minutes_cible": 4,
+  "valeur_an_adoption_complete": 47308.8,
+  "scenarios": [
+    {
+      "adoption": 0.35,
+      "heures_par_an": 492.79999999999995,
+      "valeur_an": 16558.08,
+      "solde_horizon": -32472.43
+    },
+    {
+      "adoption": 0.55,
+      "heures_par_an": 774.4000000000001,
+      "valeur_an": 26019.84,
+      "solde_horizon": -4087.15
+    },
+    {
+      "adoption": 0.75,
+      "heures_par_an": 1056,
+      "valeur_an": 35481.6,
+      "solde_horizon": 24298.13
+    }
+  ]
+}
